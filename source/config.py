@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 APP_NAME = "KillFarm Lite"
-VERSION = "2.1.1"
+VERSION = "2.2"
 SIGNATURE = "by MrØza."
 TIKTOK_NAME = "@mr.ozattv"
 TIKTOK_URL = "https://www.tiktok.com/@mr.ozattv"

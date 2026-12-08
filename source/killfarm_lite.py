@@ -1454,10 +1454,10 @@ class App:
     def tutorial(self):
         Tutorial(self)
 
-    NEWS = (("🎨", "Nouvelles couleurs", "TikTok (rose et cyan), Twitch (violet), YouTube (rouge) : ⚙ > Affichage > Couleur. "
-                                        "Boutons arrondis en relief, barre de titre sombre."),
-            ("📌", "Mini menu", "Ton logo est collé au bord de l'écran : clic dessus = le mini menu sort (+1, annuler, "
-                               "Great One, changer de farm…). Quand il est ouvert, la grande fenêtre se range."),
+    NEWS = (("🗺", "Réserve du Texas", "La nouvelle réserve est là avec ses 16 bêtes : choisis « Texas » dans ▶ Nouveau farm. "
+                                      "Le compteur reconnaît tout seul les bêtes du Texas."),
+            ("🦌", "3 nouvelles bêtes", "Oryx algazelle (avec Great One), Ankole-Watusi et Cerf du père David. "
+                                       "Classes et seuils diamant lus dans les fichiers du jeu."),
             ("🏁", "Nouvelle barre Stream", "Un tableau en bas au centre de l'écran : kills du farm, dernier GO, total et "
                                            "tes 6 grades. Position : ⚙ > Barre Stream & live."),
             ("🔴", "Barre pour ton live", "⚙ > Barre Stream & live > Lien de la barre : à coller dans TikTok LIVE Studio "

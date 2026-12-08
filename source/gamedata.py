@@ -28,6 +28,7 @@ RESERVES = (
     (19, "Askiy Ridge", "Askiy Ridge", "Askiy Ridge Hunting Preserve", "AskiyRidge.png"),
     (20, "Tòrr nan Sithean (Écosse)", "Tòrr nan Sithean", "Tòrr nan Sithean", "Scotland.png"),
     (21, "Intisuyu (Pérou)", "Intisuyu", "Intisuyu", "Peru.png"),
+    (22, "Réserve de chasse du Texas", "Texas", "Texas Hunting Reserve", "Texas.png"),
 )
 BY_RID = {r[0]: r for r in RESERVES if r[0] is not None}
 BY_EN = {r[3]: r for r in RESERVES}
