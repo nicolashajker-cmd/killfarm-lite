@@ -298,6 +298,13 @@
     "fabled": true,
     "diamant": 249.99,
     "source_niveau": "utilisateur (08/10/2026)"
+   },
+   "Texas Hunting Reserve": {
+    "classe": 4,
+    "niveau_max": 5,
+    "fabled": true,
+    "diamant": 249.99,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Daim",
@@ -725,6 +732,13 @@
     "fabled": true,
     "diamant": 255.09,
     "source_niveau": "utilisateur (08/10/2026)"
+   },
+   "Texas Hunting Reserve": {
+    "classe": 4,
+    "niveau_max": 3,
+    "fabled": true,
+    "diamant": 255.09,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Cerf de Virginie",
@@ -1506,6 +1520,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 217.29
+   },
+   "Texas Hunting Reserve": {
+    "classe": 3,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 217.29,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Cerf axis",
@@ -1543,6 +1564,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 132.2
+   },
+   "Texas Hunting Reserve": {
+    "classe": 3,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 132.26,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Antilope cervicapre",
@@ -1852,6 +1880,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 183.5
+   },
+   "Texas Hunting Reserve": {
+    "classe": 9,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 184.16,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Bison des plaines",
@@ -2192,6 +2227,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 108.0
+   },
+   "Texas Hunting Reserve": {
+    "classe": 3,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 111.7,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Antilope d'Amérique",
@@ -2223,6 +2265,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 481.41
+   },
+   "Texas Hunting Reserve": {
+    "classe": 7,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 481.41,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Wapiti des Rocheuses",
@@ -2344,6 +2393,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 144.25
+   },
+   "Texas Hunting Reserve": {
+    "classe": 5,
+    "niveau_max": null,
+    "fabled": false,
+    "diamant": 144.25,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "classe": 4,
@@ -2433,6 +2489,13 @@
     "niveau_max": 3,
     "fabled": false,
     "diamant": 4.62
+   },
+   "Texas Hunting Reserve": {
+    "classe": 1,
+    "niveau_max": 3,
+    "fabled": false,
+    "diamant": 4.7,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Dindon du Rio Grande",
@@ -3356,6 +3419,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 166.43
+   },
+   "Texas Hunting Reserve": {
+    "classe": 7,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 166.43,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "fr": "Sambar",
@@ -3598,6 +3668,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 226.05
+   },
+   "Texas Hunting Reserve": {
+    "classe": 6,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 226.05,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "classe": 6,
@@ -3622,6 +3699,13 @@
     "niveau_max": 5,
     "fabled": false,
     "diamant": 94.89
+   },
+   "Texas Hunting Reserve": {
+    "classe": 6,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 94.89,
+    "source": "fichiers du jeu (08/12/2026)"
    }
   },
   "classe": 6,
@@ -4272,7 +4356,15 @@
  {
   "en": "Desert Bighorn Sheep",
   "fr": "Mouflon du désert",
-  "reserves": {},
+  "reserves": {
+   "Texas Hunting Reserve": {
+    "classe": 5,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 197.14,
+    "source": "fichiers du jeu (08/12/2026)"
+   }
+  },
   "classe": 5,
   "classe_site": 5,
   "diamant_site": 196.93,
@@ -4284,6 +4376,97 @@
    "niveau_great_one": null,
    "poids_max": "127 kg",
    "nom_pdf": "Mouflon du Désert"
+  }
+ },
+ {
+  "en": "Scimitar Horned Oryx",
+  "fr": "Oryx algazelle",
+  "classe": 6,
+  "classe_varie_selon_reserve": false,
+  "pdf_2023": {
+   "argent": 108.36,
+   "or_": 134.77,
+   "diamant": 154.58,
+   "diamant_max": 161.18,
+   "poids_max_kg": 210.0
+  },
+  "info_pdf": {
+   "type": "Cornes",
+   "niveaux": "1-5",
+   "niveau_great_one": 10,
+   "poids_max": "210 kg / 231 kg",
+   "nom_pdf": "Oryx algazelle"
+  },
+  "source": "fichiers du jeu (MAJ Texas 08/12/2026)",
+  "niveau_great_one": 10,
+  "reserves": {
+   "Texas Hunting Reserve": {
+    "classe": 6,
+    "niveau_max": 5,
+    "fabled": true,
+    "diamant": 154.58,
+    "source": "fichiers du jeu (08/12/2026)"
+   }
+  }
+ },
+ {
+  "en": "Ankole Watusi",
+  "fr": "Ankole-Watusi",
+  "classe": 8,
+  "classe_varie_selon_reserve": false,
+  "pdf_2023": {
+   "argent": 328.45,
+   "or_": 409.89,
+   "diamant": 470.98,
+   "diamant_max": 491.34,
+   "poids_max_kg": 730.0
+  },
+  "info_pdf": {
+   "type": "Cornes",
+   "niveaux": "1-9",
+   "niveau_great_one": null,
+   "poids_max": "730 kg",
+   "nom_pdf": "Ankole-Watusi"
+  },
+  "source": "fichiers du jeu (MAJ Texas 08/12/2026)",
+  "reserves": {
+   "Texas Hunting Reserve": {
+    "classe": 8,
+    "niveau_max": 9,
+    "fabled": false,
+    "diamant": 470.98,
+    "source": "fichiers du jeu (08/12/2026)"
+   }
+  }
+ },
+ {
+  "en": "Pere David's Deer",
+  "fr": "Cerf du père David",
+  "classe": 6,
+  "classe_varie_selon_reserve": false,
+  "pdf_2023": {
+   "argent": 169.2,
+   "or_": 315.49,
+   "diamant": 425.21,
+   "diamant_max": 461.79,
+   "poids_max_kg": 214.0
+  },
+  "info_pdf": {
+   "type": "Bois",
+   "niveaux": "1-5",
+   "niveau_great_one": null,
+   "poids_max": "214 kg",
+   "nom_pdf": "Cerf du père David"
+  },
+  "source": "fichiers du jeu (MAJ Texas 08/12/2026)",
+  "reserves": {
+   "Texas Hunting Reserve": {
+    "classe": 6,
+    "niveau_max": 5,
+    "fabled": false,
+    "diamant": 425.21,
+    "source": "fichiers du jeu (08/12/2026)"
+   }
   }
  }
 ]
